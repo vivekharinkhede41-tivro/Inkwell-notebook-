@@ -1,0 +1,6 @@
+{
+  "name": "Inkwell Notebook",
+  "description": "Precision handwritten Android notebook with 1000x HD vector zoom, multi-brush ink, full image editor, adaptive paper templates, and PDF/JPG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
